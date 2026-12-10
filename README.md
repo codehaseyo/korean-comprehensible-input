@@ -40,6 +40,7 @@ A collection of useful resources for learning Korean through comprehensible inpu
 | **꼬마버스 타요 / Tayo**                                                                                                                                    | Beginner → Intermediate      | Children's animation with predictable stories and everyday vocabulary.              |
 | **블루이 / Bluey Korean Dub**                                                                                                                            | Beginner → Intermediate      | Short episodes based around familiar everyday situations.                           |
 | **Peppa Pig Korean**                                                                                                                                  | Beginner → Intermediate      | Simple stories with repetitive family and everyday vocabulary.                      |
+| [Library of Alexandria (Korean)](https://libraryofalexandria.com/ko) | Intermediate → Advanced | Classic books in Korean to read and listen to, with a free preview of every book and a free trial. |
 
 
 ## Contributing
